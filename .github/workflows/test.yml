@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+env:
+  FOUNDRY_PROFILE: ci
+
+jobs:
+  check:
+    strategy:
+      fail-fast: true
+      matrix:
+        zkSync: [true, false]
+
+    name: Foundry project
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
+      
+      - name: Install Foundry zkSync
+        if: ${{ matrix.zkSync }}
+        run: |
+          curl -L https://raw.githubusercontent.com/matter-labs/foundry-zksync/main/install-foundry-zksync | bash
+
+      - name: Show Forge version
+        run: |
+          forge --version
+
+      - name: Run Forge fmt
+        run: |
+          forge fmt --check
+        id: fmt
+
+      - name: Install Dependencies
+        run: |
+          forge soldeer install
+
+      - name: Run Forge build
+        run: |
+          forge build ${{ matrix.zkSync && '--zksync' || '--sizes' }}
+        id: build
+
+      - name: Run Forge tests
+        run: |
+          forge test -vvv ${{ matrix.zkSync && '--zksync' || '' }}
+        id: test

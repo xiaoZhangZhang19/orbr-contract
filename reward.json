@@ -1,0 +1,82 @@
+{
+  "1": {
+    "type": 1,
+    "users": [
+      {
+        "user": "0xEc7bfe234862Cf0911a32380779aB76E3F678595",
+        "raffleId": 1,
+        "hash": [
+          "0x7dec440880c4b5e90a3dfb5b4e18dc5e402021b3d11e15ae4d7184e66a55e855"
+        ],
+        "numberList": [
+          97096
+        ],
+        "winNumber": 97096
+      },
+      {
+        "user": "0xb0F1bA932B412F735c1BDA15fae8635CC44d1A90",
+        "raffleId": 1,
+        "hash": [
+          "0x7dec440880c4b5e90a3dfb5b4e18dc5e402021b3d11e15ae4d7184e66a55e855",
+          "0x1540a3687229e4c345a92dec36a960b54769770834564a86fdfa98f9e99fc32f"
+        ],
+        "numberList": [
+          97096,
+          72656
+        ],
+        "winNumber": 72656
+      },
+      {
+        "user": "0x799Fdac9Ae2a6Eb9C304D6C3035Fe32e2CB91C30",
+        "raffleId": 1,
+        "hash": [
+          "0x7dec440880c4b5e90a3dfb5b4e18dc5e402021b3d11e15ae4d7184e66a55e855",
+          "0x1540a3687229e4c345a92dec36a960b54769770834564a86fdfa98f9e99fc32f",
+          "0x1cf4494af65699f3263a39d1cbcd8d5c89ba02848bd231468ac3eb1e4d9d2d25"
+        ],
+        "numberList": [
+          97096,
+          72656,
+          50074
+        ],
+        "winNumber": 50074
+      },
+      {
+        "user": "0xAAfb7ba286F48839fA01a33eF919BbC905c864F7",
+        "raffleId": 1,
+        "hash": [
+          "0x7dec440880c4b5e90a3dfb5b4e18dc5e402021b3d11e15ae4d7184e66a55e855",
+          "0x1540a3687229e4c345a92dec36a960b54769770834564a86fdfa98f9e99fc32f",
+          "0x1cf4494af65699f3263a39d1cbcd8d5c89ba02848bd231468ac3eb1e4d9d2d25",
+          "0x183bfe3ad65013382d9eca58af83e1aef0fed2ee8c0b2c1a9203c74daf49e305"
+        ],
+        "numberList": [
+          97096,
+          72656,
+          50074,
+          70217
+        ],
+        "winNumber": 70217
+      },
+      {
+        "user": "0x0D46CEe81A2CC3fb3a3aC5a5B8F543f1eda0608e",
+        "raffleId": 1,
+        "hash": [
+          "0x7dec440880c4b5e90a3dfb5b4e18dc5e402021b3d11e15ae4d7184e66a55e855",
+          "0x1540a3687229e4c345a92dec36a960b54769770834564a86fdfa98f9e99fc32f",
+          "0x1cf4494af65699f3263a39d1cbcd8d5c89ba02848bd231468ac3eb1e4d9d2d25",
+          "0x183bfe3ad65013382d9eca58af83e1aef0fed2ee8c0b2c1a9203c74daf49e305",
+          "0x0c6efc700b5bede8b86526937f92f165f8273f3171a2eb643e48bd09a13eb4c4"
+        ],
+        "numberList": [
+          97096,
+          72656,
+          50074,
+          70217,
+          5544
+        ],
+        "winNumber": 5544
+      }
+    ]
+  }
+}

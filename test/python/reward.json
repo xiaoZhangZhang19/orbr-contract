@@ -1,0 +1,19 @@
+[
+    {
+        "type":1,
+        "users":[
+            {
+                "user":"",
+                "raffleId":1,
+                "hash":[],
+                "numberList":[],
+                "winNumber":1
+            }
+        ]
+    },
+    {
+        "type":2,
+        "user":[]
+    }
+
+]

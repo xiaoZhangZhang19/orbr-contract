@@ -1,0 +1,9 @@
+[submodule "lib/forge-std"]
+	path = lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "dependencies/era-contracts"]
+	path = dependencies/era-contracts
+	url = https://github.com/matter-labs/era-contracts
+[submodule "dependencies/solady"]
+	path = dependencies/solady
+	url = https://github.com/Vectorized/solady

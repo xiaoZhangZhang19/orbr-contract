@@ -1,0 +1,3 @@
+@zksync-contracts-0.0.1/=dependencies/era-contracts/lib/@matterlabs/zksync-contracts/l2/
+forge-std-1.9.6/=lib/forge-std/
+solady-0.1.12/=dependencies/solady/

@@ -1,0 +1,26 @@
+{
+  "name": "hardhat-project",
+  "scripts": {
+    "format": "prettier --write 'contracts/**/*.sol'"
+  },
+  "devDependencies": {
+    "@matterlabs/hardhat-zksync": "^1.1.0",
+    "@matterlabs/hardhat-zksync-node": "^1.1.0",
+    "@matterlabs/zksync-contracts": "^0.6.1",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat-storage-layout": "^0.1.7"
+  },
+  "dependencies": {
+    "@metamask/eth-sig-util": "^8.2.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@openzeppelin/hardhat-upgrades": "^3.9.0",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5",
+    "hardhat-contract-sizer": "^2.10.0",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.5.1",
+    "prettier": "^3.5.3",
+    "prettier-plugin-solidity": "^1.4.2",
+    "zksync-ethers": "^6.16.2"
+  }
+}

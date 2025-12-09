@@ -1,0 +1,7 @@
+python3 data.py data.csv -o data.json
+forge script /Users/gate/Desktop/workContract/orbr-contracts/script/Deploy3.s.sol  --rpc-url http://127.0.0.1:8545   --broadcast -vvvv --zksync
+anvil-zksync --offline --host 0.0.0.0 --port 8545 run
+node ./merkleTreeExample.js
+node ./queryProof.js identifier WF8CAAIBUwO0O0OO0O0O
+npx hardhat run test/ts/opreatorVrf.ts --network abstractLocalhost
+npx hardhat run test/ts/opreatorRaffle.ts --network abstractLocalhost

@@ -1,0 +1,6 @@
+cast send 0x3145670404041553E173c19c287286711aa716cf "claimFree(uint96)" 25 --rpc-url https://api.mainnet.abs.xyz --private-key $PRIVATE_KEY
+cast calldata-decode "mintCardTo(uint8,address,uint256,address)" "0xa36770c1000000000000000000000000000000000000000000000000000000000000000b000000000000000000000000000000000000000000000000000000000000000100000000000000000000000029973d7b70d3e0fb3bcb30db507dd1609b3642b4000000000000000000000000eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+cast sig "setTokens(address[],bool)"
+cast call 0xf477491c2FB21127E429C51A353A821CE49dC9E0 "toList(address)(bool)" 0x6D94b7da23b50b91bFde5D5AF1497da7ebFce03e --rpc-url https://api.mainnet.abs.xyz  
+cast call 0x88dCb430C49e6b984509BE8FAaffC70eeB6555d6 "hasAnyRole(address,uint256)" 0xb4EbbFFf13eF13eE480EEb1AF762FD5D5c67d589 1 --rpc-url https://api.mainnet.abs.xyz
+cast call 0x8969bA45F348a5199926e63AE859326692B052E9 "_claimWindows(uint8)(uint48,uint80,uint32,uint32,uint32,uint32)" 7 --rpc-url https://api.mainnet.abs.xyz

@@ -1,0 +1,5 @@
+npx hardhat run scripts/test/opreatorWindows.ts --network abstract
+npx hardhat run scripts/test/opreatorMint.ts --network abstract
+npx hardhat run scripts/test/opreatorCheckMint.ts --network abstract
+
+npx hardhat run scripts/test/opreatorCheckTime.ts --network abstract
